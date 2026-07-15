@@ -4,14 +4,10 @@ module.exports = defineConfig({
   allowCypressEnv: false,
 
   e2e: {
-    baseUrl: "/",
-
-    specPattern: "cypress/e2e/**/*.cy.js",
-
-    supportFile: false,
+    
 
     setupNodeEvents(on, config) {
-      return config;
+      
     },
   },
 
